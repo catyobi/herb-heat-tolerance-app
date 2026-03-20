@@ -1,0 +1,91 @@
+Number,Common Name,Scientific Name,Edible?,Medicinal Use?,Life cycle,Salt Tolerance,Drought Tolerance,Heat Tolerance,Cold Tolerance,Shade Tolerance,USDA Zone min,USDA Zone max
+1,Allspice,Pimenta dioica,Yes,Yes  ,Perennial ,1,4,5,2,2,10,11
+2,Anise,Pimpinella anisum,Yes,Yes  ,Annual,1,4,2,1,1,4,9
+3,Annatto / Achiote,Bixa orellana,Yes,Yes,Perennial ,1,4,5,2,1,10,12
+4,Basil,Ocimum spp.,Yes,Yes  ,Annual,2,2,4,1,2,9,11
+5,Bay Laurel,Laurus nobilis,Yes,Yes  ,Perennial ,4,3,3,2,2,8,10
+6,Bay Rum,Pimenta racemosa,No,Yes  ,Perennial ,2,3,5,2,4,10,11
+7,Bee Balm,Monarda didyma,Yes,Yes  ,Perennial ,3,3,3,3,3,3,9
+8,Bilimbi,Averrhoa bilimbi,Yes,Yes,Perennial ,1,4,5,2,3,10,11
+9,Black Pepper,Piper nigrum,Yes,Yes  ,Perennial ,1,2,5,1,3,10,12
+10,Borage,Borago officinalis,Yes,Yes,Annual,2,3,1,3,1,3,10
+11,Burnet,Sanguisorba minor,Yes,Yes  ,Perennial ,1,3,1,4,2,4,8
+12,Cacao,Theobroma cacao,Yes,Yes  ,Perennial ,2,2,5,1,5,11,13
+13,Calamondin,Citrus mitis,Yes,Yes  ,Perennial ,3,3,4,4,1,9,11
+14,Caraway,Carum carvi,Yes,Yes,Biennial,1,3,1,3,1,4,10
+15,Cardamom,Elettaria cardamomum,Yes,Yes  ,Perennial ,1,2,5,2,4,10,12
+16,Carob,Ceratonia siliqua,Yes,Yes,Perennial ,3,5,5,3,2,9,11
+17,Chamomile,Chamaemelum nobile,Yes,Yes,Annual,2,3,1,2,2,4,9
+18,Chervil,Anthriscus cerefolium,Yes,Yes,Annual,1,3,1,1,3,3,7
+19,Chicory,Cichorium intybus,Yes,Yes,Perennial ,3,5,4,4,1,3,10
+20,Chili Pepper,Capsicum spp,Yes,Yes,Annual,3,3,3,1,2,9,11
+21,Chives,Allium schoenoprasum,Yes,No  ,Perennial ,2,4,5,5,2,3,9
+22,Cilantro / Coriander,Coriandrum sativum,Yes,Yes  ,Annual,1,2,2,1,2,2,11
+23,Cinnamon Basil,Ocimum campechianum,Yes,Yes  ,Perennial ,2,3,5,1,3,9,11
+24,Coffee,Coffea arabica,Yes,Yes  ,Perennial ,3,3,4,2,3,10,11
+25,Cuban Oregano,Plectranthus amboinicus,Yes,Yes  ,Perennial ,1,2,5,1,3,9,11
+26,Culantro,Eryngium foetidum,Yes,Yes  ,Biennial,2,2,4,1,4,8,11
+27,Cumin,Cuminum cyminum,Yes,Yes  ,Annual,1,4,2,1,1,5,10
+28,Curry Tree,Murraya koenigii,Yes,Yes  ,Perennial ,2,4,5,2,3,9,12
+29,Dill ,Anethum graveolens,Yes,Yes  ,Annual,1,1,1,1,1,2,11
+30,Fennel,Foeniculum vulgare,Yes,Yes  ,Perennial ,1,4,2,3,3,4,9
+31,Fenugreek,Trigonella foenum-graecum,Yes,Yes  ,Annual,2,3,2,3,2,6,9
+32,Florida Anise Tree,Illicium floridanum,No,Yes  ,Perennial ,1,3,4,3,4,6,10
+33,Gardenia,Gardenia augusta,No,Yes  ,Perennial ,1,3,5,4,4,8,11
+34,Garlic,Allium sativum,Yes,Yes  ,Perennial ,2,3,2,4,2,3,8
+35,Ginger,Zingiber officinale,Yes,Yes  ,Perennial ,1,2,5,3,3,9,12
+36,Goldenrod (Giant/Fistulous),Solidago fistulosa,No,Yes  ,Perennial ,2,3,4,1,2,3,8
+37,Horseradish,Amoracia rusticana,Yes,Yes,Perennial ,1,3,4,3,1,3,9
+38,Jamaican Mint,Micromeria viminea,Yes,Yes  ,Perennial ,1,3,4,1,2,9,11
+39,Kaffir Lime,Citrus hystrix,Yes,Yes  ,Perennial ,2,3,4,2,1,10,12
+40,Lavender,Lavandula spp.,No,Yes  ,Perennial ,2,3,1,3,1,5,9
+41,Lemon,Citrus limon,Yes,Yes  ,Perennial ,2,3,3,2,1,9,11
+42,Lemon Balm,Melissa officinalis,Yes,Yes  ,Perennial ,3,3,1,3,2,4,9
+43,Lemon Verbena,Aloysia triphylla,Yes,Yes  ,Perennial ,4,3,5,3,2,8,11
+44,Lemongrass,Cymbopogon citratus,Yes,Yes  ,Perennial ,3,3,5,3,3,9,11
+45,Lime,Citrus aurantiifolia,Yes,Yes  ,Perennial ,3,3,5,2,1,10,11
+46,Lovage,Levisticum officina;e,Yes,Yes,Perennial ,1,3,2,3,2,4,9
+47,Maujean Tea,Nashia inaguensis,Yes,Yes  ,Perennial ,2,1,5,2,2,10,11
+48,Mexican Oregano,Lippia graveolens,Yes,Yes  ,Perennial ,2,4,3,3,1,8,11
+49,Mexican Terragon,Tagetes lucida,Yes,Yes,Perennial ,1,4,4,3,2,8,11
+50,Mint,Mentha spp,Yes,Yes  ,Annual,3,4,4,2,3,3,9
+51,Miracle Fruit,Synsepalum dulcificum,Yes,Possibly  ,Perennial ,3,2,5,1,1,10,11
+52,Mustard,Brassica spp.,Yes,Yes,Annual,1,3,3,2,1,6,11
+53,Myrtle,Myrtus communis,Yes,Yes  ,Perennial ,2,3,3,3,1,6,11
+54,Nasturtium,Tropaeolum majus,Yes,Yes  ,Perennial ,1,2,5,4,3,4,9
+55,New Jersey Tea,Ceanothus americanus,Yes,Yes,Perennial ,2,4,3,5,2,9,11
+56,Oregano,Origanum spp.,Yes,Yes  ,Perennial ,1,3,2,3,2,4,10
+57,Osage Orange,Maclura pomifera,No,Yes  ,Perennial ,1,4,3,5,3,4,9
+58,Pandanus,Pandanus spp.,Yes,Yes  ,Perennial ,4,3,5,2,3,4,8
+59,Parsley,Petroselinum crispum,Yes,Yes  ,Biennial,4,3,3,4,2,6,11
+60,Pepperweed,Lepidium virginicum,Yes,Yes  ,Annual,1,5,5,4,3,7,11
+61,Perilla,Perilla frutescens,Yes,Yes  ,Annual,1,3,4,3,2,9,11
+62,Red Bay,Persea borbonia,No,Yes  ,Perennial ,4,3,4,4,3,4,9
+63,Root Beer Plant,Piper auritum,Yes,Yes,Perennial ,1,2,5,3,5,8,12
+64,Rose,Rosa spp.,Yes,Yes,Perennial ,4,3,4,5,2,7,10
+65,Roselle,Hibiscus sabdariffa,Yes,Yes  ,Annual,2,2,5,2,2,5,9
+66,Rosemary,Rosmarinus officinalis,Yes,Yes  ,Perennial ,4,4,4,5,2,10,12
+67,Rue,Ruta graveolens,No,Yes  ,Perennial ,1,4,3,4,3,5,9
+68,Rumberry,Myrciaria floribunda,Yes,Yes  ,Perennial ,2,3,5,2,2,10,12
+69,Sage,Salvia officinalis,Yes,Yes  ,Perennial ,3,4,3,3,2,5,9
+70,Sassafras,Sassafras albidum,Yes,Yes,Perennial ,1,4,3,5,4,5,9
+71,Savory,Satureja spp.,Yes,Yes  ,Annual,1,3,3,4,1,5,9
+72,Sea Rocket,Cakile maritima,Yes,Possibly,Perennial ,5,4,3,4,1,8,11
+73,Sesame,Sesamum indicum,Yes,Yes  ,Annual,1,4,3,2,1,7,11
+74,Sorrel,Rumex acetosa,Yes,Yes,Perennial ,1,3,3,3,2,4,9
+75,Spicebush,Lindera benzoin,Yes,Yes  ,Perennial ,2,3,2,5,4,5,8
+76,Star Anise,Illicium verum,Yes,Yes  ,Perennial ,1,3,4,3,4,9,11
+77,Stevia,Stevia rebaudiana,Yes,Yes  ,Perennial ,1,2,3,1,2,10,11
+78,Sugarcane,Saccharum officinarum,Yes,No  ,Perennial ,2,2,5,2,2,9,11
+79,Sumac,Rhus copallinum,Yes,Yes,Perennial ,4,4,4,5,3,4,9
+80,Tamarind,Tamarindus indica,Yes,Yes  ,Perennial ,4,5,5,3,2,9,12
+81,Tarragon,Artemisia dracunculus,Yes,Yes,Perennial ,1,4,4,3,2,4,8
+82,Tea Plant,Camellia sinensis,Yes,Yes,Perennial ,1,4,3,4,4,7,9
+83,Thyme ,Thymus spp.,Yes,Yes  ,Perennial ,1,4,3,5,3,5,9
+84,Turmeric,Curcuma longa,Yes,Yes  ,Perennial ,1,2,5,2,3,8,11
+85,Vanilla (Planifolia),Vanilla planifolia,Yes,No  ,Perennial ,1,2,4,1,4,10,12
+86,Vietnamese Mint,Persicaria odorata,Yes,Yes  ,Perennial ,1,2,4,2,2,9,11
+87,Watercress,Nasturtium nasturtium,Yes,Yes  ,Perennial ,1,2,5,4,3,6,9
+88,Wild Cinnamon,Canella winterana,Yes,Yes,Perennial ,4,3,5,2,3,10,11
+89,Witch Hazel,Hamamelis virginiana,No,Yes  ,Perennial ,1,3,2,5,3,3,8
+90,Yellow Anise Tree,Illicium parviflorum,No,Yes  ,Perennial ,1,3,3,4,5,7,10
